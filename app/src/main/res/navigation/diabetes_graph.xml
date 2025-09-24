@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/diabetes_graph"
+    app:startDestination="@id/homeFragment">
+
+    <fragment
+        android:id="@+id/homeFragment"
+        android:name="com.example.diabates.fragments.diabetes.HomeFragment"
+        android:label="HomeFragment"
+        tools:layout="@layout/fragment_home" >
+
+        <action
+            android:id="@+id/action_homeFragment_to_profileFragment"
+            app:destination="@id/profileFragment" />
+        <action
+            android:id="@+id/action_homeFragment_to_resourcesFragment"
+            app:destination="@id/resourcesFragment" />
+        <action
+            android:id="@+id/action_homeFragment_to_reportsFragment"
+            app:destination="@id/reportsFragment" />
+        <action
+            android:id="@+id/action_homeFragment_to_insulinResistanceFragment"
+            app:destination="@id/insulinResistanceFragment" />
+        <action
+            android:id="@+id/action_homeFragment_to_BMIFragment"
+            app:destination="@id/BMIFragment" />
+        <action
+            android:id="@+id/action_homeFragment_to_dashboardFragment"
+            app:destination="@id/dashboardFragment" />
+        <action
+            android:id="@+id/action_homeFragment_to_mealPlanFragment"
+            app:destination="@id/mealPlanFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/dashboardFragment"
+        android:name="com.example.diabates.fragments.diabetes.DashboardFragment"
+        android:label="DashboardFragment"
+        tools:layout="@layout/fragment_dashboard" >
+        <action
+            android:id="@+id/action_dashboardFragment_to_resourcesFragment"
+            app:destination="@id/resourcesFragment" />
+        <action
+            android:id="@+id/action_dashboardFragment_to_homeFragment"
+            app:destination="@id/homeFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/reportsFragment"
+        android:name="com.example.diabates.fragments.diabetes.ReportsFragment"
+        android:label="ReportsFragment"
+        tools:layout="@layout/fragment_reports" >
+        <action
+            android:id="@+id/action_reportsFragment_to_CGMFragment"
+            app:destination="@id/CGMFragment" />
+        <action
+            android:id="@+id/action_reportsFragment_to_manualPredictionFragment"
+            app:destination="@id/manualPredictionFragment" />
+        <action
+            android:id="@+id/action_reportsFragment_to_homeFragment"
+            app:destination="@id/homeFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/resourcesFragment"
+        android:name="com.example.diabates.fragments.diabetes.ResourcesFragment"
+        android:label="ResourcesFragment"
+        tools:layout="@layout/fragment_resources" >
+        <action
+            android:id="@+id/action_resourcesFragment_to_homeFragment"
+            app:destination="@id/homeFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/profileFragment"
+        tools:layout="@layout/fragment_profile"
+        android:name="com.example.diabates.fragments.diabetes.ProfileFragment"
+        android:label="ProfileFragment" >
+        <action
+            android:id="@+id/action_profileFragment_to_homeFragment"
+            app:destination="@id/homeFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/BMIFragment"
+        android:name="com.example.diabates.fragments.diabetes.BMIFragment"
+        android:label="BMIFragment" >
+        <action
+            android:id="@+id/action_BMIFragment_to_homeFragment"
+            app:destination="@id/homeFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/insulinResistanceFragment"
+        android:name="com.example.diabates.fragments.diabetes.InsulinResistanceFragment"
+        android:label="InsulinResistanceFragment" >
+        <action
+            android:id="@+id/action_insulinResistanceFragment_to_resourcesFragment"
+            app:destination="@id/resourcesFragment" />
+        <action
+            android:id="@+id/action_insulinResistanceFragment_to_homeFragment"
+            app:destination="@id/homeFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/mealPlanFragment"
+        android:name="com.example.diabates.fragments.diabetes.MealPlanFragment"
+        android:label="MealPlanFragment" >
+        <action
+            android:id="@+id/action_mealPlanFragment_to_homeFragment"
+            app:destination="@id/homeFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/CGMFragment"
+        android:name="com.example.diabates.fragments.diabetes.CGMFragment"
+        android:label="CGMFragment" >
+        <action
+            android:id="@+id/action_CGMFragment_to_homeFragment"
+            app:destination="@id/homeFragment" />
+        <action
+            android:id="@+id/action_CGMFragment_to_manualPredictionFragment"
+            app:destination="@id/manualPredictionFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/manualPredictionFragment"
+        android:name="com.example.diabates.fragments.diabetes.ManualPredictionFragment"
+        android:label="ManualPredictionFragment" >
+        <action
+            android:id="@+id/action_manualPredictionFragment_to_homeFragment"
+            app:destination="@id/homeFragment" />
+        <action
+            android:id="@+id/action_manualPredictionFragment_to_homeFragment2"
+            app:destination="@id/homeFragment" />
+        <action
+            android:id="@+id/action_manualPredictionFragment_to_CGMFragment"
+            app:destination="@id/CGMFragment" />
+    </fragment>
+</navigation>

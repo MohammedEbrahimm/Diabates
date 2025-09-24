@@ -1,0 +1,160 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/blure_background">
+
+
+    <TextView
+        android:id="@+id/healthTv"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="50dp"
+        android:text="Health Diagnosis"
+        android:textAlignment="center"
+        android:textColor="#007BFF"
+        android:textSize="26sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="@id/guidelineRightRegister"
+        app:layout_constraintStart_toStartOf="@id/guidelineLeftRegister"
+        app:layout_constraintTop_toTopOf="parent" />
+    <!-- Hypertension -->
+    <TextView
+        android:id="@+id/labelHypertension"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="100dp"
+        android:text="Hypertension (0 = No, 1 = Yes)"
+        android:textColor="@color/black"
+        android:textSize="14sp"
+        app:layout_constraintStart_toStartOf="@id/guidelineLeftRegister"
+        app:layout_constraintTop_toBottomOf="@id/healthTv" />
+
+    <EditText
+        android:id="@+id/edHypertension"
+        android:layout_width="0dp"
+        android:layout_height="48dp"
+        android:layout_marginTop="4dp"
+        android:background="@drawable/white_background"
+        android:gravity="center"
+        android:hint="Enter 0 or 1"
+        android:inputType="number"
+        android:textColor="@color/black"
+        android:textColorHint="@color/black"
+        app:layout_constraintEnd_toEndOf="@id/guidelineRightRegister"
+        app:layout_constraintStart_toStartOf="@id/guidelineLeftRegister"
+        app:layout_constraintTop_toBottomOf="@id/labelHypertension" />
+
+    <!-- Heart Disease -->
+    <TextView
+        android:id="@+id/labelHeartDisease"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:text="Heart Disease (0 = No, 1 = Yes)"
+        android:textColor="@color/black"
+        android:textSize="14sp"
+        app:layout_constraintStart_toStartOf="@id/guidelineLeftRegister"
+        app:layout_constraintTop_toBottomOf="@id/edHypertension" />
+
+    <EditText
+        android:id="@+id/edHeartDisease"
+        android:layout_width="0dp"
+        android:layout_height="48dp"
+        android:layout_marginTop="4dp"
+        android:background="@drawable/white_background"
+        android:gravity="center"
+        android:hint="Enter 0 or 1"
+        android:inputType="number"
+        android:textColor="@color/black"
+        android:textColorHint="@color/black"
+        app:layout_constraintEnd_toEndOf="@id/guidelineRightRegister"
+        app:layout_constraintStart_toStartOf="@id/guidelineLeftRegister"
+        app:layout_constraintTop_toBottomOf="@id/labelHeartDisease" />
+
+    <!-- HbA1c Level -->
+    <TextView
+        android:id="@+id/labelHbA1c"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:text="HbA1c Level (%)"
+        android:textColor="@color/black"
+        android:textSize="14sp"
+        app:layout_constraintStart_toStartOf="@id/guidelineLeftRegister"
+        app:layout_constraintTop_toBottomOf="@id/edHeartDisease" />
+
+    <EditText
+        android:id="@+id/edHbA1cLevel"
+        android:layout_width="0dp"
+        android:layout_height="48dp"
+        android:layout_marginTop="4dp"
+        android:background="@drawable/white_background"
+        android:gravity="center"
+        android:hint="e.g. 5.6"
+        android:inputType="numberDecimal"
+        android:textColor="@color/black"
+        android:textColorHint="@color/black"
+        app:layout_constraintEnd_toEndOf="@id/guidelineRightRegister"
+        app:layout_constraintStart_toStartOf="@id/guidelineLeftRegister"
+        app:layout_constraintTop_toBottomOf="@id/labelHbA1c" />
+
+    <!-- Blood Glucose Level -->
+    <TextView
+        android:id="@+id/labelBloodGlucose"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:text="Blood Glucose Level (mg/dL)"
+        android:textColor="@color/black"
+        android:textSize="14sp"
+        app:layout_constraintStart_toStartOf="@id/guidelineLeftRegister"
+        app:layout_constraintTop_toBottomOf="@id/edHbA1cLevel" />
+
+    <EditText
+        android:id="@+id/edBloodGlucoseLevel"
+        android:layout_width="0dp"
+        android:layout_height="48dp"
+        android:layout_marginTop="4dp"
+        android:background="@drawable/white_background"
+        android:gravity="center"
+        android:hint="e.g. 110"
+        android:inputType="numberDecimal"
+        android:textColor="@color/black"
+        android:textColorHint="@color/black"
+        app:layout_constraintEnd_toEndOf="@id/guidelineRightRegister"
+        app:layout_constraintStart_toStartOf="@id/guidelineLeftRegister"
+        app:layout_constraintTop_toBottomOf="@id/labelBloodGlucose" />
+
+    <!-- Analyze Button -->
+    <com.github.leandroborgesferreira.loadingbutton.customViews.CircularProgressButton
+        android:id="@+id/AnalyzeBtn"
+        android:layout_width="wrap_content"
+        android:layout_height="56dp"
+        android:layout_marginTop="24dp"
+        android:background="@drawable/button_analyze_background"
+        android:fontFamily="@font/poppins_thin"
+        android:text="Analyze Data"
+        android:textAllCaps="false"
+        android:textColor="@color/white"
+        android:textSize="15sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/edBloodGlucoseLevel" />
+
+    <androidx.constraintlayout.widget.Guideline
+        android:id="@+id/guidelineLeftRegister"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        app:layout_constraintGuide_percent="0.09" />
+
+    <androidx.constraintlayout.widget.Guideline
+        android:id="@+id/guidelineRightRegister"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        app:layout_constraintGuide_percent="0.91" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

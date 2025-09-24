@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/blure_background">
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".fragments.loginRegister.IntroductionFragment">
+
+<TextView
+    android:id="@+id/upperText"
+    android:layout_width="314dp"
+    android:layout_height="50dp"
+    android:text="Let’s get to know you"
+    android:textColor="#05162E"
+    android:textSize="32sp"
+    android:shadowColor="#40000000"
+    android:textStyle="bold"
+    android:shadowDx="0"
+    android:shadowDy="4"
+    android:shadowRadius="4"
+    android:textAlignment="center"
+    app:layout_constraintEnd_toStartOf="@+id/guidelineEllipseRight"
+    app:layout_constraintTop_toTopOf="@+id/guidelineEllipseTop"
+    app:layout_constraintStart_toStartOf="@+id/guidelineEllipseLeft"
+    />
+
+    <TextView
+        android:layout_width="335dp"
+        android:layout_height="48dp"
+        android:text="We’ll need a few details from you to create a personalized experience"
+        android:lineSpacingExtra="5dp"
+        android:transformPivotY="-2.4dp"
+        android:textColor="#05162E"
+        android:textSize="16dp"
+        android:textAlignment="center"
+        app:layout_constraintTop_toBottomOf="@+id/guidelineEllipseBottom"
+        app:layout_constraintStart_toStartOf="@+id/guidelineEllipseLeft"
+        app:layout_constraintEnd_toStartOf="@+id/guidelineEllipseRight"
+        android:fontFamily="@font/poppins_light"
+        />
+
+
+
+    <ImageView
+        android:id="@+id/introFrame"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:src="@drawable/rafiki"
+        app:layout_constraintEnd_toEndOf="@+id/guidelineEllipseRight"
+        app:layout_constraintStart_toStartOf="@+id/guidelineEllipseLeft"
+        app:layout_constraintTop_toBottomOf="@+id/guidelineEllipseTop" />
+
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/buttonStart"
+        android:layout_width="136dp"
+        android:layout_height="56dp"
+        android:background="@drawable/button_background"
+        android:fontFamily="@font/poppins_thin"
+        android:text="start"
+        android:textAllCaps="false"
+        android:textColor="@color/white"
+        android:textSize="18sp"
+        app:layout_constraintEnd_toEndOf="@+id/introFrame"
+        app:layout_constraintStart_toStartOf="@+id/introFrame"
+        app:layout_constraintTop_toBottomOf="@+id/introFrame" />
+
+    <androidx.constraintlayout.widget.Guideline
+        android:id="@+id/guidelineLeftTexture"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        app:layout_constraintGuide_percent="0.33" />
+
+    <androidx.constraintlayout.widget.Guideline
+        android:id="@+id/guidelineEllipseLeft"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        app:layout_constraintGuide_percent="0.05" />
+
+    <androidx.constraintlayout.widget.Guideline
+        android:id="@+id/guidelineEllipseRight"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        app:layout_constraintGuide_percent="0.95" />
+
+    <androidx.constraintlayout.widget.Guideline
+        android:id="@+id/guidelineEllipseTop"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        app:layout_constraintGuide_percent="0.15" />
+
+    <androidx.constraintlayout.widget.Guideline
+        android:id="@+id/guidelineEllipseBottom"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        app:layout_constraintGuide_percent="0.62" />
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>
+
+
+</FrameLayout>

@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "412128505655",
+    "project_id": "diabates-9e53a",
+    "storage_bucket": "diabates-9e53a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:412128505655:android:7fe8ee3122fa848cd474b2",
+        "android_client_info": {
+          "package_name": "com.example.diabates"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB40xl41GcbtC7SL2B42pmyM8tKKhC4Og0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

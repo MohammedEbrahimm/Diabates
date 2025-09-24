@@ -1,0 +1,219 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/blure_background"
+    android:padding="16dp">
+
+    <!-- Insulin -->
+    <TextView
+        android:id="@+id/healthTv"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="50dp"
+        android:text="Health Diagnosis"
+        android:textAlignment="center"
+        android:textColor="#007BFF"
+        android:textSize="26sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/labelInsulin"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:text="Insulin (µU/mL)"
+        android:textColor="@color/black"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/healthTv" />
+
+    <EditText
+        android:id="@+id/edInsulin"
+        android:layout_width="0dp"
+        android:layout_height="45dp"
+        android:background="@drawable/white_background"
+        android:gravity="center"
+        android:hint="e.g. 85"
+        android:inputType="number"
+        android:textColor="@color/black"
+        android:textColorHint="@color/black"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/labelInsulin" />
+
+    <!-- Glucose -->
+    <TextView
+        android:id="@+id/labelGlucose"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:text="Glucose (mg/dL)"
+        android:textColor="@color/black"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/edInsulin" />
+
+    <EditText
+        android:id="@+id/edGlucose"
+        android:layout_width="0dp"
+        android:layout_height="45dp"
+        android:background="@drawable/white_background"
+        android:gravity="center"
+        android:hint="e.g. 120"
+        android:inputType="number"
+        android:textColor="@color/black"
+        android:textColorHint="@color/black"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/labelGlucose" />
+
+    <!-- HbA1c -->
+    <TextView
+        android:id="@+id/labelHbA1c"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:text="HbA1c (%)"
+        android:textColor="@color/black"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/edGlucose" />
+
+    <EditText
+        android:id="@+id/edHbA1c"
+        android:layout_width="0dp"
+        android:layout_height="45dp"
+        android:background="@drawable/white_background"
+        android:gravity="center"
+        android:hint="e.g. 6"
+        android:inputType="number"
+        android:textColor="@color/black"
+        android:textColorHint="@color/black"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/labelHbA1c" />
+
+    <!-- BMI -->
+    <TextView
+        android:id="@+id/labelBmi"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:text="BMI"
+        android:textColor="@color/black"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/edHbA1c" />
+
+    <EditText
+        android:id="@+id/edBmi"
+        android:layout_width="0dp"
+        android:layout_height="45dp"
+        android:background="@drawable/white_background"
+        android:gravity="center"
+        android:hint="e.g. 28"
+        android:inputType="number"
+        android:textColor="@color/black"
+        android:textColorHint="@color/black"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/labelBmi" />
+
+    <!-- HOMA-IR -->
+    <TextView
+        android:id="@+id/labelHoma"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:text="HOMA-IR"
+        android:textColor="@color/black"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/edBmi" />
+
+    <EditText
+        android:id="@+id/edHoma"
+        android:layout_width="0dp"
+        android:layout_height="45dp"
+        android:background="@drawable/white_background"
+        android:gravity="center"
+        android:hint="e.g. 2"
+        android:inputType="number"
+        android:textColor="@color/black"
+        android:textColorHint="@color/black"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/labelHoma" />
+
+    <!-- C-peptide -->
+    <TextView
+        android:id="@+id/labelCpeptide"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:text="C-peptide (ng/mL)"
+        android:textColor="@color/black"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/edHoma" />
+
+    <EditText
+        android:id="@+id/edCPeptide"
+        android:layout_width="0dp"
+        android:layout_height="45dp"
+        android:background="@drawable/white_background"
+        android:gravity="center"
+        android:hint="e.g. 3"
+        android:inputType="number"
+        android:textColor="@color/black"
+        android:textColorHint="@color/black"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/labelCpeptide" />
+
+    <!-- Family History -->
+    <Switch
+        android:id="@+id/switchFamilyHistory"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:text="Family History of Diabetes"
+        android:textColor="@color/black"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/edCPeptide" />
+
+    <!-- GAD Antibodies -->
+    <Switch
+        android:id="@+id/switchGad"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:text="GAD Antibodies"
+        android:textColor="@color/black"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/switchFamilyHistory" />
+
+    <!-- Pregnant -->
+    <Switch
+        android:id="@+id/switchPregnant"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:text="Pregnant"
+        android:textColor="@color/black"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/switchGad" />
+
+    <!-- Submit Button -->
+    <com.github.leandroborgesferreira.loadingbutton.customViews.CircularProgressButton
+        android:id="@+id/btnSubmitDiabetesType"
+        android:layout_width="wrap_content"
+        android:layout_height="56dp"
+        android:layout_marginTop="24dp"
+        android:background="@drawable/button_analyze_background"
+        android:text="Detect Type"
+        android:textColor="@color/white"
+        android:textSize="16sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/switchPregnant" />
+</androidx.constraintlayout.widget.ConstraintLayout>

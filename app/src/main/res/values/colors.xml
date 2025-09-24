@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="PrimaryBlue">#0C6CF2</color>
+    <color name="PrimaryDarkBlue">#051833</color>
+    // Text
+    <color name="LightBlue">#B6D3FB</color>
+    <color name="darkBlueText">#074191</color>
+    <color name="labelLight">#697585</color>
+    <color name="value">#05162E</color>
+    // Border
+    <color name="light">#B4BAC2</color>
+    <color name="light2">#CDD1D6</color>
+    <color name="Light3">#E6E8EB</color>
+
+    <color name="g_white">#F5F8FA</color>
+    <color name="g_dark_blue">#000759</color>
+    <color name="g_blue_gray200">#97AABD</color>
+
+
+</resources>

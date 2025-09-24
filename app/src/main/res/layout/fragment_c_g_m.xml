@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/blure_background"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="100dp"
+        android:gravity="center_horizontal"
+        android:orientation="vertical">
+
+        <!-- Title -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:paddingBottom="4dp"
+            android:text="FUTURE PREDICTIONS"
+            android:textSize="24sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_marginTop="5dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:paddingBottom="16dp"
+            android:text="Understand your health better with AI insights."
+            android:textColor="@android:color/darker_gray"
+            android:textSize="16sp" />
+
+        <!-- Glucose Info -->
+        <TextView
+            android:layout_marginTop="5dp"
+
+            android:id="@+id/tvCurrentGlucose"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Current Glucose: --"
+            android:textColor="@color/black"
+            android:textSize="16sp"
+            android:paddingBottom="8dp" />
+
+        <TextView
+            android:layout_marginTop="5dp"
+
+            android:id="@+id/tvPredictedGlucose"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Predicted Glucose: --"
+            android:textColor="@color/black"
+            android:textSize="16sp"
+            android:paddingBottom="8dp" />
+
+        <TextView
+            android:layout_marginTop="5dp"
+
+            android:id="@+id/tvTrend"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Trend: --"
+            android:textColor="@color/black"
+            android:textSize="16sp"
+            android:paddingBottom="8dp" />
+
+        <TextView
+            android:layout_marginTop="5dp"
+
+            android:id="@+id/tvSuggestedAction"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Suggested Action: --"
+            android:textColor="@color/black"
+            android:textSize="16sp"
+            android:paddingBottom="16dp" />
+
+        <!-- Chart Image -->
+        <ImageView
+
+            android:id="@+id/cgmLineChartImage"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:adjustViewBounds="true"
+            android:scaleType="fitCenter"
+            android:background="@android:color/white" />
+        <TextView
+
+            android:id="@+id/tvUseManual"
+            style="@style/h2"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="3dp"
+            android:layout_marginTop="18dp"
+            android:gravity="center"
+            android:text="Use Manual Model?"
+            android:textAlignment="center"
+            android:textColor="@color/black" />
+
+        <ProgressBar
+            android:id="@+id/progressLoadingChart"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:visibility="gone"
+            android:layout_marginTop="8dp" />
+
+    </LinearLayout>
+</ScrollView>

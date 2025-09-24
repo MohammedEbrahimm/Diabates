@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/homeFragment"
+        android:icon="@drawable/ic_home"
+        android:title="Home" />
+    <item
+        android:id="@+id/dashboardFragment"
+        android:icon="@drawable/dashboard_icn"
+        android:title="Dashboard"/>
+    <item
+        android:id="@+id/reportsFragment"
+        android:icon="@drawable/reports_icn"
+        android:title="Reports" />
+    <item
+        android:id="@+id/resourcesFragment"
+        android:icon="@drawable/article_icn"
+        android:title="Resources" />
+
+</menu>
